@@ -1,0 +1,37 @@
+/* Styles the container that displays car information */
+#car-info {
+    border: 2px solid black;     
+    padding: 20px;                  
+    margin: 10px auto;              
+    width: 400px;                   
+    text-align: center;            
+}
+
+/* Hides elements when this class is applied */
+.hidden {
+    display: none;                  
+}
+
+/* Styles the car image */
+#car-img {
+    max-width: 100%;                
+    height: auto;                
+    border: 1px solid #ccc;         
+}
+
+/* Styles the guessing user interface section */
+#guess-ui {
+    margin: 15px 0;                 
+    text-align: center;             
+}
+
+/* Styles disabled elements (like buttons) */
+.disabled {
+    opacity: 0.5;                
+    cursor: not-allowed;         
+}
+
+/* Styles the score display (correct and total guesses) */
+#correct, #total {
+    font-weight: bold;             
+}
